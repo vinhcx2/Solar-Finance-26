@@ -28,17 +28,3 @@
 4. Nhấp chuột phải vào tệp `run_all.py` chọn **Run 'run_all'**. Toàn bộ bảng kết quả (`.csv`) và 5 biểu đồ sắc nét chuẩn font Times New Roman (`.png`) sẽ tự động sinh ra trong thư mục `ket_qua/`.
 
 ---
-
-## 3. Hướng dẫn đẩy (Push) trực tiếp từ PyCharm lên GitHub (giống bài Yến Nhi)
-
-1. Đăng nhập GitHub trên trình duyệt và tạo 1 kho mới dạng **Public** (ví dụ đặt tên: `phan-tich-tai-chinh-ree-solar`).
-2. Trong **PyCharm**, mở tab **Terminal** ở góc dưới và chạy lần lượt 5 lệnh sau:
-   ```bash
-   git init
-   git add .
-   git commit -m "Hoan thien ma nguon va ket qua tieu luan 261MIE400202 - REE Solar"
-   git branch -M main
-   git remote add origin https://github.com/<ten-github-cua-ban>/phan-tich-tai-chinh-ree-solar.git
-   git push -u origin main
-   ```
-3. Sao chép đường dẫn GitHub công khai của bạn (`https://github.com/<ten-github-cua-ban>/phan-tich-tai-chinh-ree-solar`) và dán vào mục **Phụ lục 1** trong file Word tiểu luận là xong!
