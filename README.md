@@ -1,8 +1,5 @@
 # Phân tích Hiệu quả Tài chính Dự án Điện mặt trời tại Công ty Năng lượng Mặt trời REE
 
-- **Học phần:** `261MIE400202` – Khoa học dữ liệu và Phân tích kinh doanh (Trường Đại học Kinh tế – Luật, ĐHQG TP.HCM)
-- **Giảng viên hướng dẫn:** TS. Trần Duy Thanh
-- **Học viên thực hiện:** Cao Xuân Vinh (`C26604238`) – Khoa Tài chính – Ngân hàng
 - **Dữ liệu đồng bộ với Đề cương PPNCKH:** 20 dự án ĐMTMN tại CTCP Năng lượng Mặt trời REE × 20 quý (`2021Q1–2025Q4`) = **400 quan sát**.
 
 ---
