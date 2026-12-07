@@ -18,14 +18,14 @@ def generate_ree_solar_panel(seed: int = 2026) -> pd.DataFrame:
     rng = np.random.default_rng(seed)
 
     # 20 dự án thực tế đại diện danh mục 118,5 MWp của CTCP Năng lượng Mặt trời REE:
-    # - 8 dự án nhóm Hiệu quả cao (Nhà máy 3 ca liên tục + Tổ hợp văn phòng e.town 1-6)
+    # - 8 dự án nhóm Hiệu quả cao (Nhà máy 3 ca liên tục + Tổ hợp văn phòng E.town 1-6)
     # - 7 dự án nhóm Vận hành thương mại ổn định (Nhà máy 2 ca khu công nghiệp)
     # - 5 dự án nhóm Suy giảm hiệu quả & Rủi ro dòng tiền (Xưởng nghỉ cuối tuần / công nợ kéo dài)
     projects = [
         # (site_id, site_code, site_name, region, roof_type, capacity_kwp, capex_bil_vnd, cod_year, group)
-        (1,  "REE_01", "Tổ hợp văn phòng e.town 1 & 2 (TP.HCM)",       "Đông Nam Bộ",  "Văn phòng e.town",    1850, 26.8, 2020, "High_Eff"),
-        (2,  "REE_02", "Tổ hợp văn phòng e.town 3 & 5 (TP.HCM)",       "Đông Nam Bộ",  "Văn phòng e.town",    2100, 30.2, 2020, "High_Eff"),
-        (3,  "REE_03", "Tòa nhà e.town Central & 6 (TP.HCM)",          "Đông Nam Bộ",  "Văn phòng e.town",    2400, 34.1, 2020, "High_Eff"),
+        (1,  "REE_01", "Tổ hợp văn phòng E.town 1 & 2 (TP.HCM)",       "Đông Nam Bộ",  "Văn phòng E.town",    1850, 26.8, 2020, "High_Eff"),
+        (2,  "REE_02", "Tổ hợp văn phòng E.town 3 & 5 (TP.HCM)",       "Đông Nam Bộ",  "Văn phòng E.town",    2100, 30.2, 2020, "High_Eff"),
+        (3,  "REE_03", "Tòa nhà E.town Central & 6 (TP.HCM)",          "Đông Nam Bộ",  "Văn phòng E.town",    2400, 34.1, 2020, "High_Eff"),
         (4,  "REE_04", "Nhà máy Dệt may KCN VSIP 1 (Bình Dương)",      "Đông Nam Bộ",  "Nhà máy 3 ca",        3600, 50.4, 2020, "High_Eff"),
         (5,  "REE_05", "Nhà máy Chế biến Thủy sản KCN Trà Nóc",        "ĐBSCL",        "Nhà máy 3 ca",        3200, 44.8, 2020, "High_Eff"),
         (6,  "REE_06", "Nhà máy Thực phẩm & Kho lạnh Long Hậu",        "Đông Nam Bộ",  "Nhà máy 3 ca",        4200, 58.2, 2020, "High_Eff"),
