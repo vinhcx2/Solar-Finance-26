@@ -1,0 +1,4 @@
+﻿Mo_hinh,R2_Train_Pct,RMSE_Train,R2_Test_Pct,RMSE_Test,MAE_Test
+1. Hồi quy đa biến OLS (có biến tương tác),97.57,0.2597,97.14,0.2943,0.2414
+2. Hồi quy chính quy hóa Ridge (L2),97.56,0.2597,97.14,0.2944,0.2416
+3. Mô hình Học máy Phi tuyến (Ensemble),96.18,0.3254,89.85,0.5546,0.4311

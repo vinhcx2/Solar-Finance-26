@@ -1,0 +1,3 @@
+﻿Mo_hinh,TP,TN,FP,FN,Accuracy,Precision,Recall,F1,ROC_AUC
+1. Hồi quy Logistic,17,59,2,2,95.0,89.47,89.47,89.47,96.98
+2. Mô hình Tổ hợp học máy,18,59,2,1,96.25,90.0,94.74,92.31,97.67

@@ -1,0 +1,71 @@
+{
+  "n_projects": 20,
+  "n_quarters": 20,
+  "n_obs": 400,
+  "n_train": 320,
+  "n_test": 80,
+  "shortfall_total": 71,
+  "shortfall_test": 19,
+  "ols_roa_summary": {
+    "r2": 97.53,
+    "adj_r2": 97.46,
+    "f_stat": 1533.81
+  },
+  "ols_ocfr_summary": {
+    "r2": 97.66,
+    "adj_r2": 97.6,
+    "f_stat": 1624.37
+  },
+  "reg_benchmark": [
+    {
+      "Mo_hinh": "1. Hồi quy đa biến OLS (có biến tương tác)",
+      "R2_Train_Pct": 97.57,
+      "RMSE_Train": 0.2597,
+      "R2_Test_Pct": 97.14,
+      "RMSE_Test": 0.2943,
+      "MAE_Test": 0.2414
+    },
+    {
+      "Mo_hinh": "2. Hồi quy chính quy hóa Ridge (L2)",
+      "R2_Train_Pct": 97.56,
+      "RMSE_Train": 0.2597,
+      "R2_Test_Pct": 97.14,
+      "RMSE_Test": 0.2944,
+      "MAE_Test": 0.2416
+    },
+    {
+      "Mo_hinh": "3. Mô hình Học máy Phi tuyến (Ensemble)",
+      "R2_Train_Pct": 96.18,
+      "RMSE_Train": 0.3254,
+      "R2_Test_Pct": 89.85,
+      "RMSE_Test": 0.5546,
+      "MAE_Test": 0.4311
+    }
+  ],
+  "clf_benchmark": [
+    {
+      "Mo_hinh": "1. Hồi quy Logistic",
+      "TP": 17,
+      "TN": 59,
+      "FP": 2,
+      "FN": 2,
+      "Accuracy": 95.0,
+      "Precision": 89.47,
+      "Recall": 89.47,
+      "F1": 89.47,
+      "ROC_AUC": 96.98
+    },
+    {
+      "Mo_hinh": "2. Mô hình Tổ hợp học máy",
+      "TP": 18,
+      "TN": 59,
+      "FP": 2,
+      "FN": 1,
+      "Accuracy": 96.25,
+      "Precision": 90.0,
+      "Recall": 94.74,
+      "F1": 92.31,
+      "ROC_AUC": 97.67
+    }
+  ]
+}
